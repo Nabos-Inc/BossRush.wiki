@@ -17,10 +17,10 @@ Moves very fast. Unlocks the dashing boots. Good against Gaia
 Shoots rays of lights that bounces against the wall. Unlocks light arrows.
 
 ## Gaia
-Creates some holes in the floor when jumping or performing earthquakes. Unlocks the \<placeholder\>. 
+Creates some holes in the floor when jumping or performing earthquakes. Has a big sword and spins around. Unlocks the spin attack, effective against parrot.
 
 ## Parrot 
-Unlocks the parry ability. Effective against drill. 
+Unlocks the parry ability. Has a shield and blocks your melee attacks, must be stunned with the spina attack. Effective against drill. 
 
 
 
