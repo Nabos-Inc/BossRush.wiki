@@ -19,6 +19,9 @@ Shoots rays of lights that bounces against the wall. Unlocks light arrows.
 ## Gaia
 Creates some holes in the floor when jumping or performing earthquakes. Unlocks the \<placeholder\>. 
 
+## Parrot 
+Unlocks the parry ability. Effective against drill. 
+
 
 
 
