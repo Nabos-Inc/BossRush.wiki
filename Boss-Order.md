@@ -1,2 +1,2 @@
 1. Knight
-2. Pegasus => Gaia => ??? => Drill => Shieldra => LightEnemy
+2. Pegasus => Gaia => ??? => Drill => Shieldra => Genemy => Pegasus
