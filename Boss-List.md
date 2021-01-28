@@ -13,7 +13,7 @@ A knight with a lance. Unlocks the piercing effect which ignores shield. Good ag
 ## Pegasus
 Moves very fast. Unlocks the dashing boots. Good against Gaia
 
-## LightEnemey
+## Genemy
 Shoots rays of lights that bounces against the wall. Unlocks light arrows.
 
 ## Gaia
