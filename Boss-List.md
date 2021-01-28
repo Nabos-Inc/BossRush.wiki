@@ -17,7 +17,7 @@ Moves very fast. Unlocks the dashing boots. Good against Gaia
 Shoots rays of lights that bounces against the wall. Unlocks light arrows.
 
 ## Gaia
-Creates some holes in the floor when jumping or performing earthquakes. Unlocks the <draft>. 
+Creates some holes in the floor when jumping or performing earthquakes. Unlocks the \<placeholder\>. 
 
 
 
