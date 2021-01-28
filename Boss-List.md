@@ -8,7 +8,7 @@ The first boss, if he attacks you he will heal himself.
 A dragon with a shield that reflects your attacks. Unlocks a shield
 
 ## Drill
-A knight with a lance. Unlocks the piercing effect. Good against Shieldra
+A knight with a lance. Unlocks the piercing effect which ignores shield. Good against Shieldra
 
 ## Pegasus
 Moves very fast. Unlocks the dashing boots. Good against Gaia
