@@ -20,7 +20,7 @@ Shoots rays of lights that bounces against the wall. Unlocks light arrows.
 Creates some holes in the floor when jumping or performing earthquakes. Has a big sword and spins around. Unlocks the spin attack, effective against parrot.
 
 ## Parrot 
-Unlocks the parry ability. Has a shield and blocks your melee attacks, must be stunned with the spin attack. Effective against drill. 
+Unlocks the parry ability. Blocks your melee attacks, must be stunned with the spin attack. Effective against drill. 
 
 
 
