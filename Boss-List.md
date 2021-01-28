@@ -28,4 +28,8 @@ Unlocks the parry ability. Blocks your melee attacks, must be stunned with the s
 * Must use piercing arrows to unlock its weak point. 
 * Use your shield to protect against projectiles. Statues shoots arrows from around the room. 
 * Cannot be damaged from the front. 
+* Initial weakpoint is its back. 
 
+## Wingcorpion (Second phase)
+* Creates a black hole under him. Starts flying. 
+* Use light arrows to shoot its back. 
