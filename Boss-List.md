@@ -6,3 +6,6 @@ The first boss, if he attacks you he will heal you.
 
 ## Shieldra
 A dragon with a shield that reflects your attacks. 
+
+## Drill
+A knight with a lance
