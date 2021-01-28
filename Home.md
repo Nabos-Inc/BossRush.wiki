@@ -1,3 +1,6 @@
+# Main character
+Orion
+
 # Initial weapons
 
 Bow and sword.
