@@ -1,5 +1,8 @@
 List of bosses with their weapons
 
 
+## Knight
+The first boss, if he attacks you he will heal you. 
+
 ## Shieldra
 A dragon with a shield that reflects your attacks. 
