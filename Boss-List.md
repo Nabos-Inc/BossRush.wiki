@@ -22,6 +22,7 @@ Creates some holes in the floor when jumping or performing earthquakes. Has a bi
 ## Parrot 
 Unlocks the parry ability. Blocks your melee attacks, must be stunned with the spin attack. Effective against drill. 
 
-
+## Endcorpion
+Final boss
 
 
