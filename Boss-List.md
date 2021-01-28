@@ -10,13 +10,13 @@ A dragon with a shield that reflects your attacks.
 ## Drill
 A knight with a lance. Unlocks the piercing effect.
 
-# Pegasus
+## Pegasus
 Moves very fast. Unlocks the dashing boots. 
 
-# LightEnemey
+## LightEnemey
 Shoots rays of lights that bounces against the wall. Unlocks light arrows.
 
-# NoName
+## NoName
 Creates some holes in the floor when jumping or performing earthquakes. Unlocks the <draft>. 
 
 
