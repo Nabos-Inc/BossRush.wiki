@@ -23,6 +23,9 @@ Creates some holes in the floor when jumping or performing earthquakes. Has a bi
 Unlocks the parry ability. Blocks your melee attacks, must be stunned with the spin attack. Effective against drill. 
 
 ## Endcorpion
-Final boss
-
+* Holes in the room
+* Shoots lasers that from the center around the room. Must run around the room.
+* Must use piercing arrows to unlock its weak point. 
+* Use your shield to protect against projectiles. Statues shoots arrows from around the room. 
+* Cannot be damaged from the front. 
 
